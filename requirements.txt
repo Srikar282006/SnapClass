@@ -1,3 +1,4 @@
+streamlit==1.45.1
 numpy
 pandas
 #Face recognization modeules
@@ -12,9 +13,11 @@ bcrypt
 segno
 pillow
 
-streamlit==1.45.1
 
 tensorflow==2.16.1
 protobuf==4.25.3
 ml-dtypes==0.3.2
 tensorboard==2.16.2
+
+librosa
+resemblyzer
