@@ -187,14 +187,11 @@ Intelligent-Attendance-System/
 │   ├── database/
 │   ├── pipelines/
 │   ├── screens/
-│   ├── ui/
-│   └── utils/
+│   |── ui/
+│   
 │
-├── models/
 │
-├── assets/
-│
-├── requirements.txt
+├── requirements.txt-installed github repo for audio and images Deep Learning models
 │
 └── README.md
 ```
@@ -254,11 +251,11 @@ Intelligent-Attendance-System/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/intelligent-attendance-system.git
+git clone https://github.com/Srikar282006/SnapClass.git
 ```
 
 ```bash
-cd intelligent-attendance-system
+cd SnapClass
 ```
 
 ---
